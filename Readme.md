@@ -282,3 +282,8 @@ project/
 │   ├── package.json
 │   └── vite.config.js
 └── Readme.md
+
+## Live Demo
+
+- **Frontend (Netlify):** [https://easystdy.netlify.app]
+- **Backend API (Render):** [https://study-flow-oj51.onrender.com]
