@@ -1,0 +1,31 @@
+{
+  "name": "studyflow-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "StudyFlow REST API (Express + MongoDB)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cloudinary": "^2.7.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.0",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "jszip": "^3.10.1",
+    "mammoth": "^1.10.0",
+    "mongoose": "^8.17.0",
+    "multer": "^2.0.2",
+    "pdfjs-dist": "^5.4.54",
+    "tesseract.js": "^6.0.1"
+  }
+}

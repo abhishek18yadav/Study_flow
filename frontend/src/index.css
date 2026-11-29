@@ -1,0 +1,65 @@
+@import 'tailwindcss';
+
+/* Calm palette: warm paper background, deep sage primary, soft pastels for cards. */
+@theme {
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+
+  --color-paper: #f7f6f1;
+  --color-surface: #ffffff;
+  --color-ink: #1f2a2a;
+  --color-muted: #5f6b6a;
+  --color-line: #e4e2d9;
+
+  --color-primary: #2f6f5e;
+  --color-primary-hover: #275d4f;
+  --color-primary-soft: #e3efe9;
+
+  --color-accent: #e8a87c;
+  --color-danger: #b4443c;
+  --color-danger-soft: #f8e4e1;
+
+  --color-pastel-mint: #e2f1ea;
+  --color-pastel-peach: #fbe9dd;
+  --color-pastel-lavender: #ebe7f6;
+  --color-pastel-sky: #e1edf6;
+  --color-pastel-butter: #f8f1d8;
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-primary;
+  }
+}
+
+@layer components {
+  .btn,
+  .btn-primary,
+  .btn-secondary,
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-colors disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-primary {
+    @apply bg-primary text-white hover:bg-primary-hover;
+  }
+  .btn-secondary {
+    @apply border border-line bg-surface text-ink hover:bg-paper;
+  }
+  .btn-ghost {
+    @apply text-muted hover:bg-primary-soft hover:text-primary;
+  }
+  .input {
+    @apply w-full rounded-xl border border-line bg-surface px-4 py-3 text-sm text-ink placeholder:text-muted/70 transition-colors focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20;
+  }
+  .card {
+    @apply rounded-2xl border border-line bg-surface shadow-[0_1px_2px_rgba(31,42,42,0.04)];
+  }
+  .skeleton {
+    @apply animate-pulse rounded-lg bg-line/70;
+  }
+}
